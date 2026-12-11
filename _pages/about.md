@@ -17,7 +17,7 @@ social: true
 
 Hi there! I'm Charlie, a final-year DPhil student in Computer Science at the University of Oxford.
 I work on sampling from Boltzmann distributions, using both classical and learned methods.
-I'm particularly interested in applying these methods to understand peptide interactions.
+I'm particularly interested in applying these methods to understand flexible peptides and their interactions.
 My research is supervised by [Prof.&nbsp;Michael&nbsp;Bronstein](https://www.cs.ox.ac.uk/people/michael.bronstein/) and [Dr.&nbsp;Alex&nbsp;Tong](https://www.alextong.net). 
 
 I'm currently visiting the Mila - Quebec AI Institute, where I am hosted by [Dr.&nbsp;Kirill&nbsp;Neklyudov](https://necludov.github.io).
